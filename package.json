@@ -12,6 +12,6 @@
     "node-fetch": "^3.3.2"
   },
   "scripts": {
-    "start": "node app.js"
+    "start": "node init && node app.js"
   }
 }
