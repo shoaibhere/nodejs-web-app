@@ -7,11 +7,11 @@
   "author": "alphasec",
   "license": "MIT",
   "dependencies": {
-    "express": "^4.19.2",
+    "express": "^5.2.1",
     "discord.js": "^14.15.3",
     "node-fetch": "^3.3.2"
   },
   "scripts": {
-    "start": "node app.js"
+    "start": "node init && node app.js"
   }
 }
